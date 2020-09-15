@@ -1,4 +1,1 @@
-#Welcome to the GameTimer wiki!
-# A
-## B
-### C
+# Wiki-Page
